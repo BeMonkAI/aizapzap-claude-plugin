@@ -22,6 +22,8 @@ Reúne os dados do negócio que a IA usa para atender: nome, telefone, bio, ende
 - **Como a IA decide quando responder?** Em "Horário de Atendimento da IA": sempre ativa, só fora do horário comercial, ou horário personalizado.
 - **Como ligar reservas no restaurante?** Ative "Aceitar reservas". Desligado, a aba Reservas some do menu e a IA foca em fila e cardápio.
 - **Onde cadastro as mesas do restaurante?** No cartão "Mesas", que aparece com "Aceitar reservas" ligado e tem o próprio botão "Salvar mesas". Veja [Mesas](mesas.md).
+- **Quando o passo "1. Perfil" fica verde no guia "Configure sua IA"?** Com o nome do negócio e o telefone preenchidos e um clique em "Salvar". Enquanto falta algo, o guia mostra o que falta e, depois, o botão "Próximo" leva ao passo seguinte.
+- **Salvei os dados de recebimento e perdi o que digitei no perfil?** Não acontece mais: cada botão "Salvar" grava só a sua parte e o restante do que você digitou continua na tela. Clique em "Salvar" do perfil para gravar o resto.
 - **Telefones e e-mails de administradores?** Em "Notificações" você cadastra quem recebe os avisos. O telefone vai no formato +5511999999999.
 
 ## Pelo Claude
