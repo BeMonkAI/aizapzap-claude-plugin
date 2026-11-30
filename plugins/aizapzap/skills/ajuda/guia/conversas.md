@@ -21,9 +21,10 @@ Mostra os atendimentos feitos pela IA: quantos contatos, quantas mensagens, de o
 - **Para que servem os gráficos?** Mostram volume por dia, tipos de atendimento e canais de origem.
 - **A exportação não funciona.** Os botões ficam desabilitados quando não há atendimentos no filtro atual.
 - **Contato sem nome?** Aparece como "Contato anônimo".
+- **O que é "Grupo: ..." na lista?** Uma conversa num grupo do WhatsApp em que a IA responde (página Agentes IA, card "Responder em grupos"). Cada mensagem mostra quem escreveu. "Grupo do WhatsApp" sem nome é um grupo que saiu da lista.
 
 ## Pelo Claude
 ver_conversas, para consultar. Assumir o atendimento e exportar: só pelo painel.
 
 ## English
-Conversations lists every AI interaction with summaries, charts and full message history. You can filter, export to spreadsheet or PDF, and take over a chat, which pauses the AI for that contact for 2 hours. It requires the Pro tier (Negócio or Rede) or a trial.
+Conversations lists every AI interaction with summaries, charts and full message history. You can filter, export to spreadsheet or PDF, and take over a chat, which pauses the AI for that contact for 2 hours. It requires the Pro tier (Negócio or Rede) or a trial. WhatsApp group chats the AI answers show as "Grupo: <name>", with who wrote each message.
