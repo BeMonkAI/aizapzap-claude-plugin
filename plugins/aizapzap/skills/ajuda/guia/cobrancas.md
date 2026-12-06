@@ -18,7 +18,7 @@ As cobranças ficam em dois lugares:
 ## Como usar
 
 ### Antes: dados de recebimento
-1. Abra o Perfil do Estabelecimento (https://aizapzap.com.br/dashboard/profile) e desça até o cartão "Dados de recebimento".
+1. Abra o Perfil do Estabelecimento (https://aizapzap.com.br/dashboard/profile) e desça até o cartão "Dados de recebimento". Só o administrador do estabelecimento altera esse cartão; para os outros membros os campos ficam bloqueados.
 2. Preencha "Titular" (o nome que aparece para quem paga o Pix), "CPF/CNPJ" e "Chaves Pix (uma por linha)". Se aceita cartão, preencha também "Nomes na fatura do cartão (um por linha)", o nome que a maquininha mostra na fatura.
 3. Clique em "Salvar" do próprio cartão. Ele salva separado do resto do perfil.
 
