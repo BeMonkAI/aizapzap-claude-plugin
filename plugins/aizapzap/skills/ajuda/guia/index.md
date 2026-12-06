@@ -9,14 +9,14 @@ O plugin não se atualiza sozinho. Para saber a versão instalada e a mais recen
 - [CRM](crm.md): clientes em lista e em quadro por etapa, etiquetas, tipo de contato (cliente, fornecedor ou outro), ficha, importação, consentimento de novidades, rotinas de mensagens automáticas e a aba "Cobranças" com todas as cobranças. https://aizapzap.com.br/dashboard/customers
 - [Cobranças](cobrancas.md): cobrança avulsa por Pix pelo WhatsApp, criada na ficha do cliente, aba "Cobranças"; cobrança de uma resposta (arte, envio, documento assinado) que a IA encerra sozinha; lembretes automáticos ao cliente; baixa à mão ou pelo comprovante (Negócio e Rede); visão geral na aba "Cobranças" do CRM; consulta pelo Claude. Dados de recebimento no Perfil. https://aizapzap.com.br/dashboard/customers
 - [Responsável pela marca](contatos.md): na agência, cada pessoa que fala por uma marca é um cliente do CRM ligado a ela, na ficha do cliente. https://aizapzap.com.br/dashboard/customers
-- [Cardápio / Serviços / Mídia kit / Catálogo](catalogo.md): o que a IA sabe e pode vender. https://aizapzap.com.br/dashboard/knowledge
+- [Cardápio / Serviços / Mídia kit / Catálogo](catalogo.md): o que a IA sabe e pode vender, com foto do prato que a IA manda ao cliente. https://aizapzap.com.br/dashboard/knowledge
 - [WhatsApp](whatsapp.md): conexão, escalonamento e comportamento da IA. https://aizapzap.com.br/dashboard/whatsapp
 - [Instagram](instagram.md): conectar o Direct para a IA responder. https://aizapzap.com.br/dashboard/instagram
 - [Agenda e Reservas](agenda.md): horários, equipe, tipos de atendimento e reservas de mesa. https://aizapzap.com.br/dashboard/schedule e https://aizapzap.com.br/dashboard/reservations
-- [Mesas](mesas.md): mesas do restaurante com lugares, dias de reserva e se podem juntar, tempo de mesa (igual todos os dias ou por dia) e troca de mesa da reserva. Cartão "Mesas" no Perfil. https://aizapzap.com.br/dashboard/profile
+- [Mesas](mesas.md): mesas do restaurante com lugares, dias de reserva e se podem juntar, tempo de mesa (igual todos os dias ou por dia), troca de mesa da reserva, QR da mesa para o cliente pedir pelo WhatsApp e pedido na mesa. Cartão "Mesas" no Perfil. https://aizapzap.com.br/dashboard/profile
 - [Aulas](aulas.md): grade de aulas em grupo com vagas, fila de espera e confirmação de vaga. https://aizapzap.com.br/dashboard/classes
 - [Fila](fila.md): fila de espera de mesas do restaurante. https://aizapzap.com.br/dashboard/waitlist
-- [Pedidos](pedidos.md): pedidos fechados pela IA e andamento de cada um. https://aizapzap.com.br/dashboard/orders
+- [Pedidos](pedidos.md): pedidos fechados pela IA (entrega, retirada ou na mesa) e andamento de cada um, tela ao vivo com aviso de pedido novo e filtro por tipo, aviso no WhatsApp. https://aizapzap.com.br/dashboard/orders
 - [Fidelidade](fidelidade.md): regra de pontos, saldos e resgates. https://aizapzap.com.br/dashboard/loyalty
 - [Influenciadores](influenciadores.md): códigos, links e resultados por influenciador. https://aizapzap.com.br/dashboard/influencers
 - [Minha marca](minha-marca.md): kit de marca e artes prontas para postar. https://aizapzap.com.br/dashboard/brand

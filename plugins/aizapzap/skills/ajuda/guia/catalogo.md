@@ -19,10 +19,11 @@ Para quem: todos. O nome da aba muda: Cardápio (restaurante), Serviços (salão
 - **Categorias disponíveis?** Geral, Produtos e serviços, Instruções de Atendimento, Formas de Pagamento, Localização, Valores e FAQ.
 - **Posso ter validade?** Sim. Em "Válido até" você define até quando o item vale.
 - **Quais arquivos posso anexar?** PDF, Word, texto, PNG e JPG. A foto do item aceita PNG, JPG e WebP até 5 MB.
+- **A IA manda a foto do prato?** No restaurante e na marca local, se algum item público e ativo do catálogo tem foto, a IA manda a foto como imagem quando o cliente pede para ver um prato. São até 3 fotos por resposta e cada foto conta 1 mensagem na franquia. No Instagram, no grupo do WhatsApp e no chat de teste a foto não é enviada: no grupo a IA pede para o cliente pedir no privado, e no chat de teste aparece "enviaria a foto do prato no WhatsApp". A foto aparece em Conversas como "[Foto] <nome do item>".
 - **Como importar em massa?** Um CSV ou JSON com colunas como título, conteúdo, categoria e visibilidade. Linhas sem título são ignoradas.
 
 ## Pelo Claude
-listar_catalogo e salvar_item_catalogo. Importar, exportar e anexar arquivos: só pelo painel.
+listar_catalogo e salvar_item_catalogo. listar_catalogo traz "tem_foto" de cada item. salvar_item_catalogo aceita image_url só se for uma foto já enviada pelo painel (Catálogo); com outro endereço responde "Use uma foto enviada pelo painel (Catálogo).", e null limpa a foto. Enviar a foto, importar, exportar e anexar arquivos: só pelo painel.
 
 ## English
-This page is the AI's knowledge: menu items, services, products, media kit formats and FAQs. Items with a price can be sold by the AI, and items marked "AI only" are used as context but never shown to customers.
+This page is the AI's knowledge: menu items, services, products, media kit formats and FAQs. Items with a price can be sold by the AI, and items marked "AI only" are used as context but never shown to customers. In restaurants and local brands, when a public active item has a photo, the AI sends it as an image when the customer asks to see a dish (up to 3 photos per reply, each counting 1 message of the quota); it is not sent on Instagram, in WhatsApp groups (the AI asks the customer to ask in private) or in the test chat. Through Claude, listar_catalogo returns tem_foto and salvar_item_catalogo accepts image_url only for a photo already uploaded in the panel (null clears it); uploading is panel only.
