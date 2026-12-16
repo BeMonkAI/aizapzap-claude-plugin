@@ -41,6 +41,7 @@ Com áreas (varanda, salão interno, andares, subsolo), o cliente pode pedir ond
 - **Na troca, posso escolher mesa menor que o grupo?** Sim, a decisão é sua (o painel mostra um aviso). Mesa desativada, fora dos dias de reserva ou já ocupada no horário não pode. O cliente não é avisado da troca.
 - **E se eu não cadastrar mesas?** As reservas seguem como antes, sem limite de lugares. Se as mesas existem mas nenhuma aceita reserva num dia, esse dia fica sem horário de reserva.
 - **Posso ter duas mesas com o mesmo nome?** Não entre as ativas.
+- **Ao reativar uma mesa apareceu "Outra mesa ativa já usa o código do QR desta mesa".** Enquanto ela estava desativada, outra mesa ficou com o mesmo código. Gere um código novo para a outra mesa na folha de QR e salve de novo.
 - **Como o cliente escolhe a área?** Ele diz na conversa ("quero na varanda") e a IA só reserva mesa dessa área. Se não houver lugar, a IA responde "Na área Varanda não tem mesa para N pessoas nesse horário. Tem lugar em: ..." e pergunta se ele quer outra área. A IA cita a área, nunca o nome da mesa.
 - **A IA junta mesas de áreas diferentes?** Não. Com áreas, só junta mesas da mesma área.
 - **O que o link da planta mostra?** Depois da reserva, o cliente recebe "Sua mesa fica na área X. Veja a planta ou troque: <link>". No link ele vê as áreas, a mesa dele destacada e quais mesas estão livres naquele horário, sem dados de outros clientes.
