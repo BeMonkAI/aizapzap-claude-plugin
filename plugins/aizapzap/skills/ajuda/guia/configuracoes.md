@@ -19,11 +19,13 @@ Reúne equipe da conta, preferências, assinatura e segurança. Há quatro abas:
 - **Quanto custa a mensagem além do plano?** Depende do plano: R$ 0,39 no Solo (200 mensagens por mês), R$ 0,29 no Negócio (2.000) e R$ 0,22 na Rede (4.000). Os créditos comprados são gastos nesse valor.
 - **Em que idioma o painel abre?** Na primeira visita, no idioma do navegador (português ou inglês). Depois vale o que você escolher.
 - **Como funciona o teste gratuito?** Enquanto ele vale, a tela mostra a data em que termina.
+- **O que acontece quando o plano ou o teste termina?** O painel pede um plano para abrir as telas. A IA do WhatsApp e o conector do Claude ainda funcionam por 7 dias. Depois disso a IA para de responder e o conector é pausado. As mensagens continuam sendo gravadas, e quem escreve SAIR continua saindo da lista.
+- **Como voltar?** Escolha um plano na aba "Assinatura". Tudo volta em alguns minutos, com o histórico guardado.
 - **Qual o mínimo da senha?** 6 caracteres, e a confirmação precisa ser igual.
 - **Lembretes automáticos?** Quando ligados, enviam avisos por WhatsApp antes do atendimento, de 15 minutos até 48 horas antes.
 
 ## Pelo Claude
-Só pelo painel. Usuários da conta, cobrança e assinatura nunca são feitos pelo Claude.
+Só pelo painel. Usuários da conta, cobrança e assinatura nunca são feitos pelo Claude. Se uma ferramenta responder que o plano venceu, mostre o link da aba Assinatura. Sem plano, continuam funcionando só listar_estabelecimentos, abrir_chamado, listar_chamados_suporte e ver_chamado_suporte.
 
 ## English
-Settings has four tabs: Team (account members and roles), Preferences (timezone, language, reminders, theme), Billing (plans, coupons, credit packs, payment portal) and Security (password). Adding a member requires their user ID, as email invites are not supported.
+Settings has four tabs: Team (account members and roles), Preferences (timezone, language, reminders, theme), Billing (plans, coupons, credit packs, payment portal) and Security (password). Adding a member requires their user ID, as email invites are not supported. When the plan or trial ends, the WhatsApp AI and the Claude connector keep working for 7 days and then pause; messages are still recorded, and choosing a plan in Billing brings everything back.
