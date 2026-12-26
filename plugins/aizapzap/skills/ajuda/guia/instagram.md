@@ -3,7 +3,7 @@ Link: https://aizapzap.com.br/dashboard/instagram
 Para quem: todos os tipos de negócio, nos planos Negócio e Rede.
 
 ## Para que serve
-Conecta o Instagram do negócio para a IA responder as mensagens do Direct. A IA usa as mesmas configurações da página WhatsApp: nome do atendente, tom e horários. Com a conta conectada, a seção Comentários mostra os comentários dos posts para você responder ou descartar.
+Conecta o Instagram do negócio para a IA responder as mensagens do Direct. A IA usa as mesmas configurações da página WhatsApp: nome do atendente, tom e horários. Com a conta conectada, a seção Comentários mostra os comentários dos posts para você responder ou descartar. Se quiser, a mesma IA também responde os comentários.
 
 ## Como usar
 1. Salve antes a página WhatsApp, porque o Instagram aproveita essas configurações.
@@ -13,6 +13,8 @@ Conecta o Instagram do negócio para a IA responder as mensagens do Direct. A IA
 5. Abaixo do @ fica a seção Comentários, com as abas Pendentes, Respondidos e Descartados.
 6. Para responder, escreva na caixa do comentário (até 300 caracteres) e clique em "Responder". A resposta é publicada no próprio post, à vista de todos.
 7. Para tirar um comentário dos pendentes sem responder, clique em "Descartar". Isso não apaga o comentário no Instagram.
+8. Para a IA cuidar dos comentários, vá em "IA nos comentários" e escolha: Desligado (padrão), Sugerir (a IA escreve e você aprova, edita ou descarta) ou Automático (a IA publica a resposta no post).
+9. Em "Assuntos que a IA não responde", inclua o que deve ficar só com você, por exemplo reclamação ou preço. Clique em "Salvar respostas da IA".
 
 ## Dúvidas comuns
 - **Por que aparece "Ver planos"?** A conexão está disponível nos planos Negócio e Rede, e não durante o período de teste gratuito.
@@ -23,14 +25,19 @@ Conecta o Instagram do negócio para a IA responder as mensagens do Direct. A IA
 - **Os comentários não aparecem.** Só chegam os comentários feitos depois da conexão com a permissão de comentários. Se você conectou antes dessa função existir, desconecte e conecte de novo.
 - **Apareceu "Este comentário já foi respondido ou descartado".** Outra pessoa da equipe (ou o Claude) já cuidou dele. A lista atualiza sozinha depois da ação.
 - **Apareceu "a resposta pode ter sido publicada".** O Instagram não confirmou a tempo. Confira no post antes de tentar de novo; o painel não publica a mesma resposta duas vezes.
+- **Quantos comentários a IA responde por dia?** Até 30 no Negócio e 150 no Rede. Sugestão também conta. Isso não gasta a franquia do WhatsApp, e no período de teste a IA não responde comentários.
+- **Liguei a IA e os comentários antigos continuam lá.** Ela só trata os que chegarem depois de ligar. Respostas dentro da conversa de outro comentário também ficam para você.
+- **Está no Automático e a resposta ficou como sugestão.** Quando tem dúvida, a IA pede a sua aprovação: por exemplo, resposta com telefone ou link, ou pessoa que a equipe já está atendendo no Direct.
+- **A IA registra pedido ou reserva pelo comentário?** Não. Ela convida a pessoa a chamar no Direct.
 - **Dá para curtir um comentário?** Não. O Instagram não permite curtir comentários por integração, só responder, ocultar e apagar.
 
 ## Pelo Claude
 - `ver_conversas` com canal instagram e `responder_direct`: lê e responde o Direct (uma resposta por vez, até 300 caracteres, até 24 horas depois da última mensagem do cliente).
-- `ver_comentarios_instagram`: lista os comentários (pendentes, respondidos, descartados ou todos).
+- `ver_comentarios_instagram`: lista os comentários (pendentes, respondidos, descartados ou todos), com a sugestão da IA quando houver.
 - `responder_comentario_instagram`: publica uma resposta pública a um comentário, com o texto que você aprovou, até 300 caracteres.
 - `descartar_comentario_instagram`: tira o comentário dos pendentes sem responder.
+- `configurar_comentarios_instagram`: escolhe o modo da IA nos comentários (desligado, sugerir ou automático) e os assuntos que ela não responde.
 - Conectar e desconectar a conta é só pelo painel.
 
 ## English
-The Instagram page connects your business account so the AI answers Direct messages, using the same settings as the WhatsApp page. It is available on the Negócio and Rede plans (not during the free trial) and only the admin can connect. Once connected, the Comments section lists comments on your posts: reply (a public reply of up to 300 characters, posted on the post itself) or dismiss them. Liking comments is not possible through the Instagram API. Accounts connected before this feature must reconnect to receive comments. Through Claude: ver_comentarios_instagram, responder_comentario_instagram and descartar_comentario_instagram, plus ver_conversas and responder_direct for Direct messages.
+The Instagram page connects your business account so the AI answers Direct messages, using the same settings as the WhatsApp page. It is available on the Negócio and Rede plans (not during the free trial) and only the admin can connect. Once connected, the Comments section lists comments on your posts: reply (a public reply of up to 300 characters, posted on the post itself) or dismiss them. The AI can also handle comments: Off (default), Suggest (you approve) or Automatic (it posts the reply), with topics it must not answer and a daily limit (30 on Negócio, 150 on Rede). It only handles comments received after you turn it on. Liking comments is not possible through the Instagram API. Accounts connected before this feature must reconnect to receive comments. Through Claude: ver_comentarios_instagram, responder_comentario_instagram, descartar_comentario_instagram and configurar_comentarios_instagram, plus ver_conversas and responder_direct for Direct messages.
