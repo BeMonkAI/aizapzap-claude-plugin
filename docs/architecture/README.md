@@ -11,7 +11,7 @@ O ponto central: sem `version` nos manifestos ([ADR 0001](adr/0001-versionar-plu
 ## Drift de 2026-12-05 a 2027-01-02
 
 - **Estrutura: sem drift.** De `3a73d79` a `a6eef44` só mudaram 9 páginas do guia e o valor do cabeçalho de versão (`git diff --stat`). O `workspace.dsl` e os ADRs continuam valendo sem edição.
-- **Conteúdo: 1 gap novo, P1 ([#55](https://github.com/BeMonkAI/aizapzap-claude-plugin/issues/55)).** README, skill `configurar` e várias páginas do guia negam ações que o MCP faz desde 20/11/2026 (enviar mensagem, cobrar, apagar respostas). A revisão de dezembro não viu: conferiu se as ferramentas citadas existem, não se as ações negadas também existem. O repo cita 72 das 117 ferramentas do catálogo; 45 não aparecem.
+- **Conteúdo: 1 gap novo, P1 ([#55](https://github.com/BeMonkAI/aizapzap-claude-plugin/issues/55)).** README, skill `configurar` e várias páginas do guia negam ações que o MCP passou a fazer entre 11 e 23/11/2026 (enviar mensagem, cobrar, apagar respostas). A revisão de dezembro não viu: conferiu se as ferramentas citadas existem, não se as ações negadas também existem. O repo cita 72 das 117 ferramentas do catálogo; 45 não aparecem.
 - **Roadmap de dezembro: nada fechado.** #40, #42 e #43 não começaram; #41 tem o PR #47 pronto e verde, e o verificador dele passa na `main` atual.
 - **Não virou issue:** `secret_scanning` e push protection do repo estão desligados, mas a proteção de push por usuário já vale por padrão em repo público ([GitHub docs](https://docs.github.com/en/code-security/concepts/secret-security/push-protection), acesso 2027-01-02), e não há segredo aqui. Ganho pequeno.
 
