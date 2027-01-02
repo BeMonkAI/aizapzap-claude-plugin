@@ -1,6 +1,6 @@
 # Arquitetura do aizapzap-claude-plugin
 
-Última revisão: 2027-01-02 (ver [Drift](#drift-de-2026-12-05-a-2027-01-02)). Primeira: 2026-12-05 ( não havia `docs/architecture/` antes). Escopo: repo inteiro, foco `todos`, C4 até nível 2. Fonte da verdade do modelo: [`workspace.dsl`](workspace.dsl), validado com `structurizr/structurizr validate` (Docker) em 2026-12-05.
+Última revisão: 2027-01-02 (ver [Drift](#drift-de-2026-12-05-a-2027-01-02)). Primeira: 2026-12-05 (não havia `docs/architecture/` antes). Escopo: repo inteiro, foco `todos`, C4 até nível 2. Fonte da verdade do modelo: [`workspace.dsl`](workspace.dsl), validado com `structurizr/structurizr validate` (Docker) em 2026-12-05.
 
 ## Resumo executivo
 
@@ -11,7 +11,7 @@ O ponto central: sem `version` nos manifestos ([ADR 0001](adr/0001-versionar-plu
 ## Drift de 2026-12-05 a 2027-01-02
 
 - **Estrutura: sem drift.** De `3a73d79` a `a6eef44` só mudaram 9 páginas do guia e o valor do cabeçalho de versão (`git diff --stat`). O `workspace.dsl` e os ADRs continuam valendo sem edição.
-- **Conteúdo: 1 gap novo, P1 ([#55](https://github.com/BeMonkAI/aizapzap-claude-plugin/issues/55)).** README, skill `configurar` e várias páginas do guia negam ações que o MCP faz desde 20/11/2026 (enviar mensagem, cobrar, apagar respostas). A revisão de dezembro não viu: conferiu se as ferramentas citadas existem, não se as ações negadas também existem. Hoje as 62 citadas existem, e 45 das 117 do catálogo não aparecem no repo.
+- **Conteúdo: 1 gap novo, P1 ([#55](https://github.com/BeMonkAI/aizapzap-claude-plugin/issues/55)).** README, skill `configurar` e várias páginas do guia negam ações que o MCP faz desde 20/11/2026 (enviar mensagem, cobrar, apagar respostas). A revisão de dezembro não viu: conferiu se as ferramentas citadas existem, não se as ações negadas também existem. O repo cita 72 das 117 ferramentas do catálogo; 45 não aparecem.
 - **Roadmap de dezembro: nada fechado.** #40, #42 e #43 não começaram; #41 tem o PR #47 pronto e verde, e o verificador dele passa na `main` atual.
 - **Não virou issue:** `secret_scanning` e push protection do repo estão desligados, mas a proteção de push por usuário já vale por padrão em repo público ([GitHub docs](https://docs.github.com/en/code-security/concepts/secret-security/push-protection), acesso 2027-01-02), e não há segredo aqui. Ganho pequeno.
 
@@ -85,7 +85,7 @@ Um ambiente só (produção = `main`, sem `development`). GitHub hospeda o repo 
 | Atores | Dono do estabelecimento; mantenedor MonkAI; servidor do AIZapZap (leitor da versão) | `README.md:1-10`, `plugin_version.ts:8` (`BeMonkAI/aizapzap`) |
 | Containers | 3 JSON, 2 skills, guia (26 páginas + `index.md`), 1 workflow | `find` no repo |
 | Dados | Nenhum dado no repo; dado de cliente só via ferramentas do MCP | `plugins/aizapzap/skills/ajuda/SKILL.md:16-26` |
-| Integrações | MCP remoto (62 ferramentas citadas nas skills e no guia, todas presentes no catálogo em 2027-01-02) | `skills/*/SKILL.md`, `BeMonkAI/aizapzap` `supabase/functions/mcp/registry.ts` |
+| Integrações | MCP remoto (72 das 117 ferramentas do catálogo citadas nas skills e no guia em 2027-01-02) | `skills/*/SKILL.md`, `BeMonkAI/aizapzap` `supabase/functions/mcp/registry.ts` |
 | Deploy | GitHub público, branch `main`; sem `development`; CI só em `pull_request` | `.github/workflows/version.yml:2-4` |
 | Segurança | OAuth com retorno restrito a `localhost`/`claude.ai`, código de e-mail no conector (servidor) | `README.md:78-88` |
 | Escala | Não se aplica (sem runtime); aviso de versão com cache 10 min | `plugin_version.ts:29-41` |
