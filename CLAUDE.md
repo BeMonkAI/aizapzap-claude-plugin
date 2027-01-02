@@ -10,3 +10,4 @@ Plugin público do AIZapZap para o Claude Code: skills `configurar` e `ajuda` (g
 - Mudou tela, rótulo, limite ou plano no painel? Atualizar a página do guia correspondente, a seção `## English` dela e o `guia/index.md` se a tela for nova.
 - Cada página segue o mesmo molde: Link, Para quem, Para que serve, Como usar, Dúvidas comuns, Pelo Claude, English.
 - Sem travessão nos textos do guia.
+- Arquitetura (C4, gaps, ADRs): `docs/architecture/`. Mudou a forma de distribuir, a versão ou o apontamento do MCP? Atualizar o `workspace.dsl` e o README de lá.
